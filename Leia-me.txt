@@ -1,0 +1,15 @@
+O projeto final existe em 3 modelos.
+
+.exe está na pasta dist.
+
+main.py que é o código da streamlit, que vai ser transformado em uma http.
+
+app.py que é um código python normal, que pode ser rodado pelo terminal.
+
+Ao executar o código vá em
+return mysql.connector.connect(
+            host='localhost',
+            database='evento',
+            user='root',       # Altere conforme o seu usuario local
+            password='root'    # Altere conforme a sua senha local
+        )
